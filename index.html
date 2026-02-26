@@ -160,12 +160,10 @@
                 <h2 class="text-lg font-bold uppercase tracking-widest text-slate-400">Laudo Técnico de Maturidade IA</h2>
             </div>
 
-            <!-- Saudação Personalizada -->
             <div class="mb-8 text-center">
                 <h3 id="personalized-greeting" class="text-xl md:text-2xl font-semibold text-white">...</h3>
             </div>
 
-            <!-- Mapa de Maturidade -->
             <div class="glass-panel p-6 md:p-10 rounded-[20px] mb-8 text-center overflow-hidden">
                 <p class="text-xs text-brand-lime font-bold uppercase tracking-[0.4em] mb-8">Mapa de Maturidade Institucional</p>
                 <div id="radarChartContainer">
@@ -173,7 +171,6 @@
                 </div>
             </div>
 
-            <!-- Score Geral -->
             <div class="glass-panel p-10 rounded-[20px] mb-8 text-center">
                 <p class="text-xs text-brand-lime font-bold uppercase tracking-[0.4em] mb-4">Status de Prontidão IA</p>
                 <h3 id="result-title" class="text-4xl font-bold text-white mb-6">...</h3>
@@ -183,7 +180,6 @@
                 <p class="text-lg text-slate-400 font-light">Pontuação Consolidada: <span id="result-score" class="text-white font-bold">0</span> / 50</p>
             </div>
 
-            <!-- Análise por Domínio -->
             <div class="glass-panel p-8 md:p-12 rounded-[20px] mb-8 text-left">
                 <h3 class="text-2xl font-bold text-white mb-10 flex items-center gap-4 border-b border-slate-800 pb-6">
                     <i class="fa-solid fa-microchip text-brand-cyan"></i> Eficiência Governamental
@@ -191,21 +187,18 @@
                 <div id="topic-results" class="space-y-12"></div>
             </div>
 
-            <!-- Seu Diagnóstico Profundo -->
             <div class="glass-panel p-10 md:p-16 rounded-[20px] mb-8 text-left">
                 <h3 class="text-2xl font-bold text-white mb-6">Seu Diagnóstico Estratégico</h3>
                 <div class="h-1.5 w-32 bg-brand-solid mb-10 rounded-full"></div>
                 <div id="deep-analysis-content" class="text-slate-300 leading-relaxed space-y-8 text-lg font-light text-justify"></div>
             </div>
 
-            <!-- Plano de Ação Imediato -->
             <div class="glass-panel p-10 md:p-16 rounded-[20px] mb-8 text-left border-l-8 border-brand-lime">
                 <h3 class="text-2xl font-bold text-white mb-6">Plano de Ação Sugerido</h3>
                 <div class="h-1.5 w-32 bg-brand-lime mb-10 rounded-full"></div>
                 <div id="action-plan-content" class="text-slate-300 leading-relaxed space-y-6 text-lg font-light"></div>
             </div>
 
-            <!-- ACELERAÇÃO XERTICA -->
             <div class="glass-panel p-10 rounded-[20px] mb-8 border-l-8 border-brand-cyan text-left">
                 <h3 class="text-2xl font-bold text-white leading-tight mb-6">Como a Xertica.ai impulsiona sua gestão</h3>
                 <div class="bg-slate-900 p-6 rounded-xl border border-slate-800 mb-8">
@@ -244,8 +237,8 @@
     </main>
 
     <iframe name="hidden_iframe" id="hidden_iframe" style="display:none"></iframe>
-    <!-- Form configurado com os IDs corretos identificados -->
-    <form id="googleForm" action="https://docs.google.com/forms/u/0/d/1Qrl4Zi4wo0_Ozm4NVlUawmHcCPfOGfUiuhFzVIhFxsA/formResponse" method="POST" target="hidden_iframe" class="hidden">
+    <!-- Form configurado com os IDs corretos do formulário do usuário -->
+    <form id="googleForm" action="https://docs.google.com/forms/d/e/1FAIpQLSefw_Yu8p1M3RRi64ar4mwtarPQe_UpaNUXGMnK6J67h_Jlsw/formResponse" method="POST" target="hidden_iframe" class="hidden">
         <input type="hidden" name="entry.435378479" id="g_name">
         <input type="hidden" name="entry.482089224" id="g_email">
         <input type="hidden" name="entry.147241097" id="g_q1">
@@ -269,7 +262,7 @@
                       options: [
                           { val: 1, label: "A) A triagem é manual, gerando gargalos e atrasos frequentes." },
                           { val: 3, label: "B) Utilizamos sistemas digitais, mas ainda depende de interpretação humana." },
-                          { val: 5, label: "C) Utilizamos IA para classificar demandas por relevância e urgência." }
+                          { val: 5, label: "C) Utilizamos IA para classificar demandas por relevância e urgência" }
                       ], analysis: { 
                           low: "O uso de processos manuais sugere que o tempo de resposta institucional pode ser demorado, o que poderia favorecer o acúmulo de solicitações. Existe a possibilidade de que demandas importantes não recebam a atenção necessária no tempo adequado, o que tem potencial para impactar negativamente a imagem do órgão perante o cidadão.", 
                           med: "Embora o órgão conte com sistemas digitais, a análise de cada pedido parece depender do esforço individual de cada servidor. Esse modelo pode acarretar demora no desfecho das solicitações, uma vez que a agilidade fica limitada à capacidade de leitura e interpretação manual, podendo gerar esperas mesmo em fluxos eletrônicos.", 
@@ -381,7 +374,7 @@
                       ], analysis: { 
                           low: "A falta de clareza sobre como o sistema chega a um resultado pode trazer insegurança administrativa. Sem justificativas fáceis de entender, poderia ser difícil prestar contas ou fundamentar decisões perante fiscalizadores, o que tem potencial para comprometer a transparência institucional.", 
                           med: "Existem registros técnicos, mas a tradução da lógica do sistema para uma linguagem de gestão pode ser demorada. Esse cenário talvez exija intervenção manual constante para explicar decisões, o que consome tempo e poderia dificultar auditorias rápidas de conformidade normativa.", 
-                          high: "O modelo de transparência plena favorece a prestação de contas e busca garantir que cada ato automatizado tenha uma justificativa clara. Isso pode trazer segurança para a gestão, facilitando auditorias e assegurando que a tecnologia seja uma aliada estratégica da transparência pública." 
+                          high: "O modelo de transparência plena favorece a prestação de contas e pode trazer segurança para a gestão, facilitando auditorias e assegurando que a tecnologia seja uma aliada estratégica da transparência pública." 
                       }
                     },
                     { id: 10, text: "Como o órgão garante que o atendimento e as decisões administrativas seguem as normas mais recentes (decretos, portarias e regulamentos)?", 
@@ -411,7 +404,7 @@
                 section.items.forEach(item => {
                     html += `<div id="q-box-${item.id}" class="glass-panel p-6 rounded-2xl"><p class="text-sm md:text-base text-slate-100 mb-6 font-medium">${item.text}</p><div class="flex flex-col gap-3">`;
                     item.options.forEach(opt => {
-                        html += `<div><input type="radio" name="q${item.id}" id="q${item.id}_${opt.val}" value="${opt.val}" required><label for="q${item.id}_${opt.val}" class="block w-full text-left p-4 rounded-xl border border-slate-700 cursor-pointer text-xs transition-all hover:bg-slate-800">${opt.label}</label></div>`;
+                        html += `<div><input type="radio" name="q${item.id}" id="q${item.id}_${opt.val}" value="${opt.val}" required data-label="${opt.label}"><label for="q${item.id}_${opt.val}" class="block w-full text-left p-4 rounded-xl border border-slate-700 cursor-pointer text-xs transition-all hover:bg-slate-800">${opt.label}</label></div>`;
                     });
                     html += `</div></div>`;
                 });
@@ -427,7 +420,7 @@
                     const radios = document.getElementsByName(`q${item.id}`);
                     let sel = null; for(let r of radios) { if(r.checked) sel = r; }
                     if (sel) { 
-                        responses[item.id] = { val: parseInt(sel.value) };
+                        responses[item.id] = { val: parseInt(sel.value), text: sel.getAttribute('data-label') };
                         document.getElementById(`q-box-${item.id}`).classList.remove('unanswered'); 
                         answered++;
                     } else { 
@@ -540,7 +533,7 @@
             resultsData.total = total;
             if (total <= 15) { 
                 resultsData.title = "Gestão Analógica (Demanda Manual)"; 
-                resultsData.deep = `<strong>Análise Técnica Sugerida:</strong> O diagnóstico indica que o órgão pode operar com processos fragmentados e dependência de fluxos manuais. A tecnologia atual talvez sirva primordialmente para registro, o que poderia favorecer o 'esquecimento institucional' de informações estratégicas.<br><br><strong>Potenciais riscos administrativos:</strong> Pode haver tendência de lentidão no tempo de resposta e risco de decisões administrativas divergentes. A possível ausência de uma memória técnica centralizada talvez exponha a gestão a falhas evitáveis, dificultando auditorias de conformidade.<br><br><strong>Oportunidade Estratégica:</strong> Organizar o conhecimento técnico e as normas do órgão em uma base digital inteligente pode tornar o atendimento mais ágil e oferecer maior segurança para as decisões da gestão.`;
+                resultsData.deep = `<strong>Análise Técnica Sugerida:</strong> O diagnóstico indica que o órgão pode operar com processos fragmentados e dependência de fluxos manuais. A tecnologia atual talvez sirva primordialmente para registro, o que poderia favorecer o 'esquecimento institucional' de informações estratégicas.<br><br><strong>Potenciais riscos administrativos:</strong> Pode haver tendência de lentidão no tempo de resposta e risco de decisões administrativas divergentes. A possível ausência de uma memória técnica centralizada talvez exponha a gestão a falhas evitáveis, dificultando auditorias de conformidade.<br><br><strong>Oportunidade Estratégica:</strong> Centralizar as normas e o conhecimento técnico do órgão em uma base digital de consulta rápida pode diminuir a demora no atendimento e conferir maior segurança para as decisões institucionais.`;
                 resultsData.plan = `<div class="p-4 bg-slate-800 rounded-lg border border-slate-700 mb-3"><strong>1. Mapeamento de Pontos Críticos:</strong> Identificar onde o fluxo de informações pode estar travando por depender de tarefas puramente manuais.</div><div class="p-4 bg-slate-800 rounded-lg border border-slate-700 mb-3"><strong>2. Fundação de Dados:</strong> Organizar as regras e procedimentos internos de forma digital para que a tecnologia possa apoiar as tarefas técnicas no futuro.</div><div class="p-4 bg-slate-800 rounded-lg border border-slate-700"><strong>3. Preservação de Memória:</strong> Criar regras para garantir que o conhecimento técnico permaneça no órgão, evitando que ele se perca quando houver troca de equipe.</div>`;
             }
             else if (total <= 30) { 
@@ -564,9 +557,14 @@
             document.getElementById('deep-analysis-content').innerHTML = `<p>${resultsData.deep}</p>`;
             document.getElementById('action-plan-content').innerHTML = resultsData.plan;
 
+            // Envio para o Google Forms enviando o texto da opção selecionada
             document.getElementById('g_name').value = capitalizedName;
             document.getElementById('g_email').value = clientData.email;
-            for(let i=1; i<=10; i++) { if(document.getElementById(`g_q${i}`)) document.getElementById(`g_q${i}`).value = responses[i].val; }
+            for(let i=1; i<=10; i++) { 
+                if(document.getElementById(`g_q${i}`)) {
+                    document.getElementById(`g_q${i}`).value = responses[i].text; 
+                }
+            }
             document.getElementById('googleForm').submit();
 
             document.getElementById('landing-page').classList.add('hidden-page');
